@@ -26,7 +26,9 @@ A separate Help document is included with every MX Fluxbox installation.
 
 New users may find some of the terms used in this manual to be unfamiliar or confusing.
 We have tried to limit the use of difficult terms and concepts, but some are simply unavoidable.
-.. Buscar la referencia a otro documento que sera el glossary.
+..
+   This is a commentary
+
 The :doc:`glossary` located at the end of the document provides definitions and comments that will help you understand difficult passages.
 
 All content is © 2024 by MX Linux Inc. and released under GPLv3. Citation should read:
