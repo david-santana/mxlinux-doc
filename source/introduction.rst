@@ -8,7 +8,7 @@ About this manual
 
 .. figure:: images/manuals.png
 
-   The *need* for manuals (xkcd.com).
+   The *need* for manuals (`xkcd.com <https://xkcd.com/>`_).
 
 The MX Users Manual is the product of a large group of volunteers from the MX Linux community.
 As such, it will inevitably contain errors and omissions, although we have worked hard to minimize them.
@@ -45,7 +45,9 @@ Users are highly varied in their attitude toward MX Linux--or any operating syst
 Some may just want an appliance that simply works, like a coffee pot that produces a hot drink upon demand.
 Others may be curious about how it actually works, i.e., why they get coffee and not some thick sludge.
 This section is intended to get the second group oriented.
-The first group might prefer to jump ahead to Section 1.3: “Get informed!”.
+The first group might prefer to jump ahead to :ref:`get-informed`
+
+.. Ver si podemos hacer que aparezcan la seccion  // Section 1.3: “Get informed!”.
 
 MX Linux is a desktop version of the fusion of the GNU collection of free software and the Linux kernel, both begun in the early 1990s.
 GNU/Linux, or more simply and commonly referred to as just “Linux,” is a free and open-source operating system (OS) that has a unique and very successful approach to everything from kernel to tools to file structure (Section 7).
@@ -87,6 +89,8 @@ Relying on the excellent upstream work by Linux and the open-source community, w
 
 The MX Dev Team is composed of a group of volunteers of various backgrounds, talents and interests. For details, see About us. Special thanks for strong ongoing support of this project go to the MX Linux Packagers, video producers, our great volunteers, and all our translators!
 
+.. _get-informed:
+
 *************
 Get informed!
 *************
@@ -95,9 +99,9 @@ The desktop icons link to two helpful documents: the FAQs and the User Manual.
 
 * The FAQs provides a quick orientation for new users by answering the questions most commonly asked on the Forum.
 
-* This Users Manual provides a detailed look at the OS. Few people read it from front to back, but it can be consulted quickly 1) by using the outline to jump to the general topic that interests you, or 2) by pressing Alt + F1 to open it and Ctrl + F to search for a particular item.
+* This Users Manual provides a detailed look at the OS. Few people read it from front to back, but it can be consulted quickly 1) by using the outline to jump to the general topic that interests you, or 2) by pressing **Alt + F1** to open it and **Ctrl + F** to search for a particular item.
 
-* Other information sources include the Forum, Wiki, online video collection, and various social media accounts. These resources are most easily reached through the Home page.
+* Other information sources include the `Forum <https://forum.mxlinux.org/>`_, `Wiki <https://mxlinux.org/wiki>`_ online video collection, and various social media accounts. These resources are most easily reached through `the Home page <https://mxlinux.org>`_.
 
 ***************
 Support and EOL
