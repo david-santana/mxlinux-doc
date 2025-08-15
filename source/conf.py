@@ -17,6 +17,7 @@ release = '0.1'
 extensions = []
 
 templates_path = ['_templates']
+html_logo = "images/MX_LINUX_Logo.svg"
 exclude_patterns = []
 numfig = True
 
@@ -31,7 +32,16 @@ html_sidebars = {
   "**": []
 }
 html_theme_options = {
-   # ...
-   "navbar_align": "right"
-   # ...
+   "use_edit_page_button": "True",
+
 }
+
+html_context = {
+    "gitlab_user": "david-santana",
+    "gitlab_repo": "mxlinux-doc",
+    "gitlab_version": "main",
+    "doc_path": "source",
+}
+
+
+
